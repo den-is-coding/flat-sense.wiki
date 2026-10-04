@@ -5,6 +5,7 @@ Welcome to the flat-sense wiki!
 - **[[Avito-Parsing-and-Proxies]]** — парсинг Авито: антибот (Qrator), прокси (решение, формат `AVITO_PROXIES`, параметры пула), куки, env-переменные, HTTP API, хранение, роадмап issue.
 - **[[User-Behavior-Home-Purchase]]** — продуктовое исследование: сколько объектов покупатель просматривает до покупки, длительность поиска, инвестор vs «для себя», freemium-лимиты аналогов, рекомендация по лимитам free-тарифа FlatSense (issue [#53](https://github.com/den-is-coding/flat-sense/issues/53)).
 - **[[Competitors-Russia]]** — конкурентная карта РФ: сервисы аналитики/оценки недвижимости (Авито, Циан, Яндекс, Домклик, ЕРЗ, БН, M2, Revkit, ADRstat и др.) — функционал, тарифы с датами, лимиты, выводы: ниши, ценообразование, риски копирования (issue [#54](https://github.com/den-is-coding/flat-sense/issues/54)).
+- **[[Hosting-Analysis]]** — исследование хостингов для staging/прода (issue [#78](https://github.com/den-is-coding/flat-sense/issues/78)): сравнительная таблица 13 провайдеров (цены на 2026-10-04, free tier/trial, оплата из РФ, 152-ФЗ), карточки с источниками; рекомендация: staging — Selectel VDS 2-2-40 (400 ₽/мес), прод — Selectel VDS 4-8-80 (1 100 ₽/мес).
 
 ## Источники правды в репозитории
 
