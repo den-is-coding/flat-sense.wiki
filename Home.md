@@ -21,6 +21,7 @@ Welcome to the flat-sense wiki!
 | 05.10 | #46 | Черновики оферты и политики 152-ФЗ (docs/legal) — PR #119 |
 | 05.10 | #3 | pkg/kafka: продюсер/консьюмер (segmentio/kafka-go), конверт event_id, DLQ, graceful shutdown — PR #123 |
 | 05.10 | #4 | parser: консьюмер parse-requests → parsed-ads (parsed_ad/parse_error), KAFKA_BROKERS-флаг, живой e2e — PR #124; follow-up #125 |
+| 05.10 | #5 | ads-service: проекция ads (000018), консьюмер parsed-ads, gRPC 4 метода, живой e2e — PR #126 |
 
 ## Эпики (issues)
 
