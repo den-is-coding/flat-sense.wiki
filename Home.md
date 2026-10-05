@@ -19,6 +19,7 @@ Welcome to the flat-sense wiki!
 | до 05.10 | #17, #22, #53, #54, #57, #58, #64, #66, #67, #78, #107 | CI-базис, парсер, research, админка, планировки, оценка, карта-макет |
 | 05.10 | #2 | gRPC-контракты ads/analyzer (buf + генерация в pkg/proto) — PR #120 |
 | 05.10 | #46 | Черновики оферты и политики 152-ФЗ (docs/legal) — PR #119 |
+| 05.10 | #3 | pkg/kafka: продюсер/консьюмер (segmentio/kafka-go), конверт event_id, DLQ, graceful shutdown — PR #123 |
 
 ## Эпики (issues)
 
