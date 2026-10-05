@@ -22,6 +22,7 @@ Welcome to the flat-sense wiki!
 | 05.10 | #3 | pkg/kafka: продюсер/консьюмер (segmentio/kafka-go), конверт event_id, DLQ, graceful shutdown — PR #123 |
 | 05.10 | #4 | parser: консьюмер parse-requests → parsed-ads (parsed_ad/parse_error), KAFKA_BROKERS-флаг, живой e2e — PR #124; follow-up #125 |
 | 05.10 | #5 | ads-service: проекция ads (000018), консьюмер parsed-ads, gRPC 4 метода, живой e2e — PR #126 |
+| 05.10 | #6 | analyzer в потоке: консьюмер parsed-ads → ad_roi_results → gRPC UpdateAnalysis → analysis_results; gRPC 50056 — PR #127 |
 
 ## Эпики (issues)
 
